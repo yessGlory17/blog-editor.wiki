@@ -3,8 +3,8 @@
 2. Add List
 
 ## FEATURES TO ADD
-1. Navbar
+1. Navbar (complete)
 2. Publish Button
-3. Tag Input
+3. Tag Input (complete)
 4. Responsive
 
